@@ -1,0 +1,6 @@
+{
+  "name": "PDF EDU KIDS",
+  "description": "Hệ thống tạo, giao, làm và chấm bài tập PDF tương tác dành cho học sinh tiểu học lớp 1–5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars for PDF workspace */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Tiptap Rich Text Content & Editor Typography (>=16px Vietnamese legibility) */
+.edu-richtext {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #0F172A;
+}
+
+.edu-richtext p {
+  margin: 0.25rem 0;
+}
+
+.edu-richtext p:first-child {
+  margin-top: 0;
+}
+
+.edu-richtext p:last-child {
+  margin-bottom: 0;
+}
+
+.edu-richtext ul {
+  list-style-type: disc;
+  padding-left: 1.4rem;
+  margin: 0.4rem 0;
+}
+
+.edu-richtext ol {
+  list-style-type: decimal;
+  padding-left: 1.4rem;
+  margin: 0.4rem 0;
+}
+
+.edu-richtext table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.6rem 0;
+  font-size: 0.95rem;
+}
+
+.edu-richtext th,
+.edu-richtext td {
+  border: 1px solid #CBD5E1;
+  padding: 0.45rem 0.65rem;
+  vertical-align: top;
+}
+
+.edu-richtext th {
+  background-color: #F8FAFC;
+  font-weight: 600;
+}
+
+.edu-richtext img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  border: 1px solid #E2E8F0;
+  margin: 0.5rem 0;
+}
+
+.edu-richtext .ProseMirror {
+  outline: none;
+  min-height: 88px;
+}
+
+.edu-richtext .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: #94A3B8;
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
